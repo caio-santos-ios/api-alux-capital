@@ -1,0 +1,32 @@
+using AutoMapper;
+using api_alux_capital.src.Models;
+using api_alux_capital.src.Shared.DTOs;
+
+
+
+namespace api_alux_capital.src.Configuration
+{
+    public class MapperProfile : Profile
+    {
+        public MapperProfile()
+        {            
+            #region MASTER DATA
+            CreateMap<UpdateUserDTO, User>().ReverseMap();
+            
+            CreateMap<CreateProfileUserDTO, ProfileUser>().ReverseMap();
+            CreateMap<UpdateProfileUserDTO, ProfileUser>().ReverseMap();
+            #endregion
+            
+            #region SETTINGS
+            CreateMap<CreateLoggerDTO, Logger>().ReverseMap();
+            CreateMap<UpdateLoggerDTO, Logger>().ReverseMap();
+            
+            CreateMap<CreateTemplateDTO, Template>().ReverseMap();
+            CreateMap<UpdateTemplateDTO, Template>().ReverseMap();
+
+            CreateMap<CreateTriggerDTO, Trigger>().ReverseMap();
+            CreateMap<UpdateTriggerDTO, Trigger>().ReverseMap();
+            #endregion
+        }
+    }
+}

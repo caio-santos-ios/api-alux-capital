@@ -1,0 +1,6 @@
+@api_alux_capital_HostAddress = http://localhost:5039
+
+GET {{api_alux_capital_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
